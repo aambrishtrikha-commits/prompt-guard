@@ -1,0 +1,19 @@
+{
+  "name": "prompt-guard",
+  "version": "1.0.0",
+  "description": "Linter and hardener for AI system prompts",
+  "main": "src/index.js",
+  "bin": { "prompt-guard": "src/index.js" },
+  "type": "module",
+  "scripts": {
+    "lint": "node src/index.js lint",
+    "test": "node tests/run.js"
+  },
+  "keywords": ["prompt", "linter", "ai", "voice-agent", "claude", "system-prompt", "guardrails", "safety"],
+  "author": "Ankit Ambrish Trikha",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aambrishtrikha-commits/prompt-guard"
+  }
+}
